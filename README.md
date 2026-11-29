@@ -2,9 +2,11 @@
 
 Learn Static NAT, Dynamic NAT, PAT and Port Forwarding on one topology.
 
-![Topology](images/topology.png)
+<img width="1732" height="625" alt="NAT" src="https://github.com/user-attachments/assets/f5de61bb-a6ab-4799-bac7-63fa4b0f0458" />
 
-**Completed:** Labs 0-4. See [lab results and troubleshooting](docs/results.md).
+
+**Completed:** Labs 0-4. See <img width="1172" height="187" alt="image" src="https://github.com/user-attachments/assets/e84db955-369c-4849-b48c-35023dd7239e" />
+
 
 | Folder | Contents |
 |--------|----------|
